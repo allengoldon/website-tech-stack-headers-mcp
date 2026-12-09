@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "currency": "USD",
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "actor-start",
+      "title": "Actor Run Start",
+      "description": "Charged once when a Website Tech Stack & Security Headers MCP run initializes.",
+      "priceUsd": 0.005,
+      "priceMicroUsd": 5000
+    },
+    {
+      "eventName": "site-fingerprinted",
+      "title": "Website Fingerprinted & Audited",
+      "description": "Charged per public HTTPS/HTTP website fingerprinted and evaluated for CSP/HSTS security headers, TLS, AI readiness, and SEO.",
+      "priceUsd": 0.004,
+      "priceMicroUsd": 4000
+    },
+    {
+      "eventName": "tech-signal-emitted",
+      "title": "Technology Signal Emitted",
+      "description": "Charged per unique verified technology fingerprint detected and emitted in the output dataset.",
+      "priceUsd": 0.002,
+      "priceMicroUsd": 2000
+    }
+  ]
+}

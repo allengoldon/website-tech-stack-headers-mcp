@@ -1,0 +1,103 @@
+{
+  "title": "Website Tech Stack, Security Headers & AI Readiness Input",
+  "description": "Provide one or more public HTTPS/HTTP URLs to fingerprint 80+ web technologies, grade CSP/HSTS security headers (A+-F), inspect TLS certificates, and evaluate AI-agent readiness (llms.txt, robots.txt AI bots, .well-known/mcp, JSON-LD).",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Public URLs",
+      "type": "array",
+      "description": "List of public HTTPS or HTTP URLs to fingerprint and audit (loopback, private, link-local, CGNAT, and cloud metadata IPs are blocked via DNS-pinned SSRF protection).",
+      "editor": "stringList",
+      "prefill": [
+        "https://example.com/",
+        "https://www.python.org/"
+      ],
+      "default": [
+        "https://example.com/",
+        "https://www.python.org/"
+      ]
+    },
+    "checkSecurityHeaders": {
+      "title": "Grade CSP, HSTS & Security Headers (A+-F)",
+      "type": "boolean",
+      "description": "Evaluate Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, COOP/CORP, and cookie security flags.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "checkTls": {
+      "title": "Inspect TLS/SSL Certificate",
+      "type": "boolean",
+      "description": "Inspect TLS protocol version, cipher suite, certificate issuer, SANs, and days until expiration for HTTPS targets.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "checkAiReadiness": {
+      "title": "Check AI-Agent Readiness (/llms.txt, /robots.txt, /.well-known/mcp)",
+      "type": "boolean",
+      "description": "Probe /llms.txt, /llms-full.txt, /robots.txt AI bot policies, /.well-known/mcp, and Schema.org JSON-LD structured data.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "checkSeo": {
+      "title": "Check Technical SEO Metadata",
+      "type": "boolean",
+      "description": "Analyze title, meta description, canonical link, OpenGraph, Twitter Card, H1 structure, html lang, viewport, and /sitemap.xml.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "includeRawHeaders": {
+      "title": "Include Sanitized HTTP Response Headers",
+      "type": "boolean",
+      "description": "Include normalized, PII-scrubbed response headers (with Set-Cookie values redacted to flag names only) in dataset output.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "maxUrls": {
+      "title": "Maximum URLs Per Run",
+      "type": "integer",
+      "description": "Maximum number of URLs processed per run (1 to 50).",
+      "editor": "number",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "timeoutSeconds": {
+      "title": "Network Timeout (Seconds)",
+      "type": "integer",
+      "description": "Per-request socket and TLS timeout in seconds (3 to 30).",
+      "editor": "number",
+      "default": 12,
+      "minimum": 3,
+      "maximum": 30
+    },
+    "maxHtmlBytes": {
+      "title": "Maximum HTML Body Size (Bytes)",
+      "type": "integer",
+      "description": "Maximum bytes downloaded from each target HTML response.",
+      "editor": "number",
+      "default": 1500000,
+      "minimum": 65536,
+      "maximum": 5000000
+    },
+    "maxRedirects": {
+      "title": "Maximum Redirect Hops",
+      "type": "integer",
+      "description": "Maximum number of HTTP/HTTPS redirects followed per URL (each hop is independently SSRF-validated).",
+      "editor": "number",
+      "default": 5,
+      "minimum": 0,
+      "maximum": 10
+    },
+    "maxBudgetUsd": {
+      "title": "Maximum Budget Cap (USD)",
+      "type": "number",
+      "description": "Optional finite Pay-Per-Event (PPE) spending cap in USD. Omit for unlimited.",
+      "editor": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

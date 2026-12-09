@@ -1,0 +1,22 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website Tech Stack & Security Headers Output",
+  "type": "object",
+  "properties": {
+    "summary": {
+      "type": "string",
+      "title": "Run Summary (JSON)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "brief": {
+      "type": "string",
+      "title": "Tech Stack & Security Audit Brief (Markdown)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/TECH_STACK_AUDIT_BRIEF.md"
+    },
+    "results": {
+      "type": "string",
+      "title": "Fingerprinted Website Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

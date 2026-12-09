@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Website Tech Stack & Security Headers Overview",
+      "transformation": {
+        "fields": [
+          "hostname",
+          "status",
+          "httpStatusCode",
+          "techCount",
+          "securityGrade",
+          "securityScore",
+          "aiReadinessScore",
+          "seoScore",
+          "topTechnologies",
+          "finalUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "hostname": {
+            "label": "Hostname",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "httpStatusCode": {
+            "label": "HTTP Status",
+            "format": "number"
+          },
+          "techCount": {
+            "label": "Tech Detected",
+            "format": "number"
+          },
+          "securityGrade": {
+            "label": "Security Grade",
+            "format": "text"
+          },
+          "securityScore": {
+            "label": "Security (0-100)",
+            "format": "number"
+          },
+          "aiReadinessScore": {
+            "label": "AI Readiness (0-100)",
+            "format": "number"
+          },
+          "seoScore": {
+            "label": "SEO (0-100)",
+            "format": "number"
+          },
+          "topTechnologies": {
+            "label": "Detected Stack",
+            "format": "text"
+          },
+          "finalUrl": {
+            "label": "Final URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

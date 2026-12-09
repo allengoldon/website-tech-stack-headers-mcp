@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "website-tech-stack-headers-mcp",
+  "title": "Website Tech Stack, Security Headers (A+-F) & AI Readiness MCP",
+  "description": "Zero-browser pure-Python deterministic HTTP/HTML/header/script/meta/cookie fingerprinting across 80+ frameworks, CMS, CDN/WAF, payment, analytics, and auth technologies, paired with CSP/HSTS security header grading (A+-F), TLS inspection, AI-agent readiness (llms.txt, robots.txt AI bots, .well-known/mcp, Schema.org JSON-LD), TECH_STACK_AUDIT_BRIEF.md generation, Zero-PII output, DNS-pinned SSRF protection, and Hosted/Stdio MCP support.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
