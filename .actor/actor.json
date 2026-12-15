@@ -13,5 +13,15 @@
   "storages": {
     "dataset": "./dataset_schema.json"
   },
-  "dockerfile": "../Dockerfile"
+  "dockerfile": "../Dockerfile",
+  "seoTitle": "Website Tech Stack, Security Headers & AI MCP",
+  "seoDescription": "Zero-config HTTP tech stack, CSP/HSTS security headers (A+-F), TLS, and llms.txt AI readiness MCP without headless browsers or paid API keys.",
+  "categories": [
+    "MCP_SERVER",
+    "DEVELOPER_TOOLS",
+    "SEO_TOOLS",
+    "AI"
+  ],
+  "readme": "../README.md",
+  "webServerMcpPath": "/mcp"
 }
