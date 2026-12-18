@@ -4,7 +4,7 @@ A zero-browser, pure Python standard-library **Website Tech Stack Detector**, **
 
 > **Run 24×7 Hosted or Upgrade Your Workflow:**
 > - **Run Hosted on Apify Store / Cloud MCP:** [Apify Store (`devpulse_labs/website-tech-stack-headers-mcp`)](https://apify.com/devpulse_labs/website-tech-stack-headers-mcp) · [One-Click Hosted MCP (`mcp.apify.com`)](https://mcp.apify.com/?actors=devpulse_labs/website-tech-stack-headers-mcp) · [GitHub Source](https://github.com/allengoldon/website-tech-stack-headers-mcp)
-> - **Deliver White-Label Client Audits for AI Readiness (llms.txt), SEO & Security Headers?** → [**AI GEO & Technical SEO Audit Agency Kit**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit)
+> - **Deliver White-Label Client Audits for AI Readiness (llms.txt), SEO & Security Headers?** → [**AI GEO & Technical SEO Audit Agency Kit**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) · [**Live White-Label Agency Report Preview (`Cmd/Ctrl+P` → PDF)**](https://allengoldon.github.io/previews/ai-geo-agency-audit-report.html)
 > - **Get All 10+ Engineering, GEO, DevSecOps & MCP Kits (Save 60%+):** → [**DevPulse All-Access Bundle ($99 Solo / $149 Team)**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle)
 > - **Enforce Automated GitHub CI/CD PR Blocking Gates:** → [**DevPulse AI-Ready PR Gate (GitHub Marketplace)**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate)
 
